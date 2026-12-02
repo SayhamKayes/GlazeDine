@@ -1,0 +1,8 @@
+{
+  "name": "Ember & Table — Animated Culinary Dining & Admin Platform",
+  "description": "A fully animated modern restaurant experience featuring an interactive Dish Orbit Carousel, live ordering, AI culinary concierge, and a real-time dynamic Admin Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
